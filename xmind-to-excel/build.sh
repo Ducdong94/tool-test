@@ -1,0 +1,1 @@
+python -m PyInstaller --onefile --console xmind_tool.py
